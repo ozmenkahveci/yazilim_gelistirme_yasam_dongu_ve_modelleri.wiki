@@ -1,1 +1,1 @@
-Welcome to the yazilim_gelistirme_yasam_dongu_ve_modelleri wiki!
+
